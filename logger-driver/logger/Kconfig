@@ -1,0 +1,9 @@
+config LOGGER_REGISTER
+    bool "logging register for the spi2c driver"
+    default n
+    depends on HN_SPI2C
+    select LOG
+    select LOG_OUTPUT
+    select LOG_RUNTIME_FILTERING
+    help
+      enables the logging register
